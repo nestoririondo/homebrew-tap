@@ -7,6 +7,10 @@ cask "nowboard" do
   desc "Calm board for your day: Today, Backlog, Done"
   homepage "https://nowboard.nestoririondo.com/"
 
+  livecheck do
+    skip "Updated by Nowboard's release script"
+  end
+
   depends_on macos: :sonoma
 
   app "Nowboard.app"
