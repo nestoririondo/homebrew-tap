@@ -7,7 +7,7 @@ cask "nowboard" do
   desc "Calm board for your day: Today, Backlog, Done"
   homepage "https://nowboard.nestoririondo.com/"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Nowboard.app"
 
