@@ -6,7 +6,7 @@ Mac apps by Néstor Iriondo, for [Homebrew](https://brew.sh).
 brew install --cask nestoririondo/tap/nowboard
 ```
 
-- **Nowboard**: a calm board for your day. <https://nowboard.nestoririondo.com/>
+- **Nowboard**: a calm board for your day. <https://usenowboard.com/>
 
 Your tasks are Markdown files in a folder you choose; `brew uninstall --zap` removes the app and its settings, never your task files.
 
