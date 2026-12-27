@@ -1,6 +1,6 @@
 cask "nowboard" do
-  version "1.15,22"
-  sha256 "a4441baf62e0b10d23c7b9dd60bdc5ff416f18481e6367d378933f4f12c92bfe"
+  version "1.16,23"
+  sha256 "ad1b03727a5f1d848efeabe908cd7aa083350bd353afc0b509f0ed6d375ba3c9"
 
   url "https://usenowboard.com/downloads/Nowboard-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Nowboard"
